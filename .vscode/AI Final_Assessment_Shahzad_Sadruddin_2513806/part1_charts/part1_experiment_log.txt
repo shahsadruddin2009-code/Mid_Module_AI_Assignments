@@ -1,0 +1,78 @@
+====================================================================================================
+                           PART 1: BASELINE DQN TRAINING - EXPERIMENT LOG                           
+====================================================================================================
+Start Time: 2025-12-08 14:52:47
+====================================================================================================
+
+
+====================================================================================================
+EXPERIMENT CONFIGURATION
+====================================================================================================
+Start Time: 2025-12-08 14:52:47
+
+HYPERPARAMETERS:
+  Architecture: Baseline (2 Hidden Layers)
+  Input Size: 11
+  Hidden Size: 256
+  Output Size: 3
+  Learning Rate: 0.001
+  Gamma (Discount Factor): 0.9
+  Memory Size: 100000
+  Batch Size: 1000
+  Total Episodes: 500
+  Epsilon Start: Adaptive (high exploration early)
+  Epsilon Decay: Game-based decay
+  Optimizer: Adam
+  Loss Function: MSE
+
+
+Episode 50: Score=1, Record=3, Avg(100)=0.58, Epsilon=71.000
+
+Episode 100: Score=11, Record=12, Avg(100)=1.37, Epsilon=21.000
+  Observations: Low performance - agent struggling with basic strategy
+
+Episode 150: Score=36, Record=51, Avg(100)=14.26, Epsilon=-29.000
+
+Episode 200: Score=35, Record=71, Avg(100)=30.42, Epsilon=-79.000
+  Observations: Strong performance - advanced strategies emerging
+
+Episode 250: Score=19, Record=71, Avg(100)=34.80, Epsilon=-129.000
+
+Episode 300: Score=22, Record=71, Avg(100)=34.42, Epsilon=-179.000
+  Observations: Strong performance - advanced strategies emerging
+
+Episode 350: Score=30, Record=71, Avg(100)=35.03, Epsilon=-229.000
+
+Episode 400: Score=29, Record=71, Avg(100)=35.93, Epsilon=-279.000
+  Observations: Strong performance - advanced strategies emerging
+
+Episode 450: Score=43, Record=71, Avg(100)=35.78, Epsilon=-329.000
+
+Episode 500: Score=23, Record=71, Avg(100)=32.94, Epsilon=-379.000
+  Observations: Strong performance - advanced strategies emerging
+
+----------------------------------------------------------------------------------------------------
+FINAL RESULTS
+----------------------------------------------------------------------------------------------------
+  Total Episodes: 500
+  Best Score: 71
+  Mean Score: 27.02
+  Worst Score: 0
+  Avg Last 100: 32.94
+  Avg First 100: 1.37
+  Improvement: 31.57
+  Std Dev: 17.71
+  Training Time: 20.29 minutes
+
+ANALYSIS & OBSERVATIONS:
+  Training Stability: Variable
+  Learning Progress: Improved by 31.57 points from first to last 100 episodes
+  Exploration: Final epsilon around -379
+  Memory Usage: 100000/100000 experiences stored
+  Performance: Strong
+  Catastrophic Forgetting: Not observed
+
+====================================================================================================
+End Time: 2025-12-08 15:13:04
+====================================================================================================
+

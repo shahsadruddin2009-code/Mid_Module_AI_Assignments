@@ -1,0 +1,75 @@
+====================================================================================================
+                              PART 3: MEMORY ANALYSIS - EXPERIMENT LOG                              
+====================================================================================================
+Start Time: 2025-12-08 16:59:08
+====================================================================================================
+
+
+====================================================================================================
+EXPERIMENT: Memory Analysis - Increased-Large
+====================================================================================================
+Start Time: 2025-12-08 16:59:08
+
+HYPERPARAMETERS:
+  Architecture: Increased
+  Memory Size: 500,000 experiences
+  Memory Label: Large
+  Input Size: 11
+  Hidden Size: 256
+  Output Size: 3
+  Learning Rate: 0.001
+  Gamma: 0.9
+  Batch Size: 1000
+  Episodes: 500
+
+
+Episode 50: Score=0, Record=1, Avg(100)=0.06, Memory=1.3%
+
+Episode 100: Score=0, Record=1, Avg(100)=0.16, Memory=2.9%
+  Observations: Early training - building experience base
+
+Episode 150: Score=0, Record=1, Avg(100)=0.04, Memory=4.8%
+
+Episode 200: Score=1, Record=1, Avg(100)=0.02, Memory=6.7%
+  Observations: Early training - building experience base
+
+Episode 250: Score=0, Record=1, Avg(100)=0.04, Memory=8.6%
+
+Episode 300: Score=0, Record=1, Avg(100)=0.00, Memory=10.6%
+  Observations: Early training - building experience base
+
+Episode 350: Score=0, Record=1, Avg(100)=0.04, Memory=12.5%
+
+Episode 400: Score=0, Record=1, Avg(100)=0.06, Memory=14.5%
+  Observations: Early training - building experience base
+
+Episode 450: Score=0, Record=1, Avg(100)=0.06, Memory=16.5%
+
+Episode 500: Score=0, Record=1, Avg(100)=0.06, Memory=18.5%
+  Observations: Early training - building experience base
+
+----------------------------------------------------------------------------------------------------
+FINAL RESULTS
+----------------------------------------------------------------------------------------------------
+  Total Episodes: 500
+  Best Score: 1
+  Mean Score: 0.05
+  Worst Score: 0
+  Avg Last 100: 0.06
+  Avg First 100: 0.11
+  Improvement: -0.05
+  Std Dev: 0.23
+  Training Time: 28.43 minutes
+
+ANALYSIS & OBSERVATIONS:
+  Training Stability: Stable
+  Learning Progress: Improved by -0.05 points
+  Memory Configuration: 500,000 experiences (Large)
+  Memory Efficiency: Average utilization: 8.8%
+  Catastrophic Forgetting: Detected - negative improvement
+  Performance Rating: Moderate
+
+====================================================================================================
+End Time: 2025-12-08 17:27:34
+====================================================================================================
+

@@ -1,0 +1,75 @@
+====================================================================================================
+                              PART 3: MEMORY ANALYSIS - EXPERIMENT LOG                              
+====================================================================================================
+Start Time: 2025-12-08 15:15:26
+====================================================================================================
+
+
+====================================================================================================
+EXPERIMENT: Memory Analysis - Baseline-Small
+====================================================================================================
+Start Time: 2025-12-08 15:15:26
+
+HYPERPARAMETERS:
+  Architecture: Baseline
+  Memory Size: 10,000 experiences
+  Memory Label: Small
+  Input Size: 11
+  Hidden Size: 256
+  Output Size: 3
+  Learning Rate: 0.001
+  Gamma: 0.9
+  Batch Size: 1000
+  Episodes: 500
+
+
+Episode 50: Score=2, Record=3, Avg(100)=0.42, Memory=53.3%
+
+Episode 100: Score=10, Record=10, Avg(100)=2.52, Memory=100.0%
+  Observations: Memory near capacity - experiencing forgetting
+
+Episode 150: Score=39, Record=63, Avg(100)=27.94, Memory=100.0%
+
+Episode 200: Score=43, Record=71, Avg(100)=33.90, Memory=100.0%
+  Observations: Memory near capacity - experiencing forgetting
+
+Episode 250: Score=16, Record=71, Avg(100)=37.46, Memory=100.0%
+
+Episode 300: Score=33, Record=71, Avg(100)=36.08, Memory=100.0%
+  Observations: Memory near capacity - experiencing forgetting
+
+Episode 350: Score=62, Record=74, Avg(100)=34.88, Memory=100.0%
+
+Episode 400: Score=38, Record=74, Avg(100)=35.50, Memory=100.0%
+  Observations: Memory near capacity - experiencing forgetting
+
+Episode 450: Score=56, Record=74, Avg(100)=35.88, Memory=100.0%
+
+Episode 500: Score=32, Record=74, Avg(100)=34.02, Memory=100.0%
+  Observations: Memory near capacity - experiencing forgetting
+
+----------------------------------------------------------------------------------------------------
+FINAL RESULTS
+----------------------------------------------------------------------------------------------------
+  Total Episodes: 500
+  Best Score: 74
+  Mean Score: 27.86
+  Worst Score: 0
+  Avg Last 100: 34.95
+  Avg First 100: 1.47
+  Improvement: 33.48
+  Std Dev: 18.20
+  Training Time: 19.71 minutes
+
+ANALYSIS & OBSERVATIONS:
+  Training Stability: Variable
+  Learning Progress: Improved by 33.48 points
+  Memory Configuration: 10,000 experiences (Small)
+  Memory Efficiency: Average utilization: 91.3%
+  Catastrophic Forgetting: Minimal
+  Performance Rating: Excellent
+
+====================================================================================================
+End Time: 2025-12-08 15:35:08
+====================================================================================================
+

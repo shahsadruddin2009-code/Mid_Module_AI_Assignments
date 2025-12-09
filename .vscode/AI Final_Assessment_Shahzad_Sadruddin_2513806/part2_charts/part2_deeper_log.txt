@@ -1,0 +1,73 @@
+====================================================================================================
+                          PART 2: ARCHITECTURE COMPARISON - EXPERIMENT LOG                          
+====================================================================================================
+Start Time: 2025-12-08 14:08:42
+====================================================================================================
+
+
+====================================================================================================
+EXPERIMENT: Architecture Comparison - Deeper
+====================================================================================================
+Start Time: 2025-12-08 14:08:42
+
+HYPERPARAMETERS:
+  Architecture: Deeper
+  Input Size: 11
+  Hidden Size: 256
+  Output Size: 3
+  Learning Rate: 0.001
+  Gamma: 0.9
+  Memory Size: 100000
+  Batch Size: 1000
+  Episodes: 500
+
+
+Episode 50: Score=0, Record=1, Avg(100)=0.04
+
+Episode 100: Score=0, Record=1, Avg(100)=0.04
+  Observations: Architecture struggling - low scores
+
+Episode 150: Score=0, Record=1, Avg(100)=0.04
+
+Episode 200: Score=0, Record=1, Avg(100)=0.00
+  Observations: Architecture struggling - low scores
+
+Episode 250: Score=0, Record=1, Avg(100)=0.00
+
+Episode 300: Score=0, Record=1, Avg(100)=0.04
+  Observations: Architecture struggling - low scores
+
+Episode 350: Score=0, Record=1, Avg(100)=0.04
+
+Episode 400: Score=0, Record=1, Avg(100)=0.06
+  Observations: Architecture struggling - low scores
+
+Episode 450: Score=0, Record=1, Avg(100)=0.02
+
+Episode 500: Score=0, Record=1, Avg(100)=0.04
+  Observations: Architecture struggling - low scores
+
+----------------------------------------------------------------------------------------------------
+FINAL RESULTS
+----------------------------------------------------------------------------------------------------
+  Total Episodes: 500
+  Best Score: 1
+  Mean Score: 0.03
+  Worst Score: 0
+  Avg Last 100: 0.04
+  Avg First 100: 0.04
+  Improvement: 0.00
+  Std Dev: 0.18
+  Training Time: 26.95 minutes
+
+ANALYSIS & OBSERVATIONS:
+  Training Stability: Stable
+  Learning Progress: Improved by 0.00 points
+  Final Performance: Last 100 avg: 0.04
+  Architecture Efficiency: 15,507 parameters
+  Performance Rating: Needs Tuning
+
+====================================================================================================
+End Time: 2025-12-08 14:35:39
+====================================================================================================
+

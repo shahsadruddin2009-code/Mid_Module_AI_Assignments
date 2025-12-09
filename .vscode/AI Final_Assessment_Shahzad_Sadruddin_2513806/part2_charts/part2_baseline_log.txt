@@ -1,0 +1,73 @@
+====================================================================================================
+                          PART 2: ARCHITECTURE COMPARISON - EXPERIMENT LOG                          
+====================================================================================================
+Start Time: 2025-12-08 13:32:43
+====================================================================================================
+
+
+====================================================================================================
+EXPERIMENT: Architecture Comparison - Baseline
+====================================================================================================
+Start Time: 2025-12-08 13:32:43
+
+HYPERPARAMETERS:
+  Architecture: Baseline
+  Input Size: 11
+  Hidden Size: 256
+  Output Size: 3
+  Learning Rate: 0.001
+  Gamma: 0.9
+  Memory Size: 100000
+  Batch Size: 1000
+  Episodes: 500
+
+
+Episode 50: Score=0, Record=4, Avg(100)=0.50
+
+Episode 100: Score=1, Record=9, Avg(100)=1.12
+  Observations: Architecture struggling - low scores
+
+Episode 150: Score=36, Record=52, Avg(100)=24.50
+
+Episode 200: Score=38, Record=77, Avg(100)=39.06
+  Observations: Strong performance - architecture performing well
+
+Episode 250: Score=29, Record=77, Avg(100)=35.38
+
+Episode 300: Score=39, Record=77, Avg(100)=36.96
+  Observations: Strong performance - architecture performing well
+
+Episode 350: Score=22, Record=77, Avg(100)=31.50
+
+Episode 400: Score=16, Record=77, Avg(100)=39.68
+  Observations: Strong performance - architecture performing well
+
+Episode 450: Score=38, Record=77, Avg(100)=38.48
+
+Episode 500: Score=33, Record=77, Avg(100)=37.24
+  Observations: Strong performance - architecture performing well
+
+----------------------------------------------------------------------------------------------------
+FINAL RESULTS
+----------------------------------------------------------------------------------------------------
+  Total Episodes: 500
+  Best Score: 77
+  Mean Score: 28.44
+  Worst Score: 0
+  Avg Last 100: 37.24
+  Avg First 100: 0.81
+  Improvement: 36.43
+  Std Dev: 18.83
+  Training Time: 15.03 minutes
+
+ANALYSIS & OBSERVATIONS:
+  Training Stability: Variable
+  Learning Progress: Improved by 36.43 points
+  Final Performance: Last 100 avg: 37.24
+  Architecture Efficiency: 3,843 parameters
+  Performance Rating: Strong
+
+====================================================================================================
+End Time: 2025-12-08 13:47:45
+====================================================================================================
+

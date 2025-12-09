@@ -1,0 +1,47 @@
+{
+  "Baseline": {
+    "architecture": "Baseline",
+    "model_name": "Baseline (2 Layers - Original)",
+    "total_params": 3843,
+    "training_time": 903.5798907279968,
+    "total_episodes": 500,
+    "final_score": 33,
+    "best_score": 77,
+    "mean_score": 28.442,
+    "avg_last_100": 37.24,
+    "avg_first_100": 0.81,
+    "improvement": 36.43,
+    "std_dev": 18.83089578326002,
+    "worst_score": 0
+  },
+  "Increased": {
+    "architecture": "Increased",
+    "model_name": "Increased (4 Layers + Residual)",
+    "total_params": 52099,
+    "training_time": 1256.8088190555573,
+    "total_episodes": 500,
+    "final_score": 0,
+    "best_score": 2,
+    "mean_score": 0.06,
+    "avg_last_100": 0.02,
+    "avg_first_100": 0.14,
+    "improvement": -0.12000000000000001,
+    "std_dev": 0.2615339366124404,
+    "worst_score": 0
+  },
+  "Deeper": {
+    "architecture": "Deeper",
+    "model_name": "Deeper (7 Layers + Residual + LayerNorm)",
+    "total_params": 15507,
+    "training_time": 1617.2092545032501,
+    "total_episodes": 500,
+    "final_score": 0,
+    "best_score": 1,
+    "mean_score": 0.032,
+    "avg_last_100": 0.04,
+    "avg_first_100": 0.04,
+    "improvement": 0.0,
+    "std_dev": 0.17600000000000002,
+    "worst_score": 0
+  }
+}
